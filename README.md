@@ -1,6 +1,6 @@
 ## Hi there 👋🏻
-### I'm EisFragment. I used to be passionate of learning.
-*I don't really know how to code, i'm not trying either.*
+### I'm Agnes Alessia. I used to be passionate of learning.
+*I don't really know how to code, i'm trying.*
 
 - 🔭 I’m currently working on ...
   - I'm not working on anything rn, i always had things i would like to put time into, but at the end of the day i do nothing.
